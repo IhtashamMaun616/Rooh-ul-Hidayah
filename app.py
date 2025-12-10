@@ -181,7 +181,7 @@ RESPONSES = {
         " إِنَّ مَعَ الْعُسْرِ يُسْرًا  *“Indeed, with hardship comes ease.”* (Qur’an 94:6)",
         "وَمَا كَانَ رَبُّكَ نَسِيًّا “And your Lord is never forgetful.” (Qur’an 19:64)  ",
         "عَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ “Perhaps you dislike something, but it is good for you.” (Qur’an 2:216)",
-        "*Allah is with the patient.(Qur’an 2:153) Remember, after every night comes a dawn.”* ",
+        "ان الله مع الصّبرين *Allah is with the patient.(Qur’an 2:153) Remember, after every night comes a dawn.”* ",
         "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا “Allah does not burden a soul beyond what it can bear.” (Qur’an 2:286)",
         "وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا “Whoever relies on Allah, He will make a way out.” (Qur’an 65:2-3)",
         " يا رب ارزقني راحةً لقَلبي وطمأنينةً لنفسي Dua : “Ya Rabb… grant peace to my heart and tranquility to my soul.”",
@@ -221,10 +221,10 @@ def analyze_mood(text):
         return "empty"
     text = text.lower()
 
-    sad_words = ["sad","tired","stressed","anxious","alone","crying","depressed","angry",
+    sad_words = ["sad","tired","stressed","anxious","alone","crying","depressed","angry","sick","ill",
     "hurt","broken","lost","empty","useless","failure","give up","can't take any more"]
-    happy_words = ["happy","grateful","fine","good","hopeful","calm","relaxed","peaceful","feeling blessed",
-    "proud of myself"]
+    happy_words = ["happy","grateful","fine","good","hopeful","calm","relaxed","peaceful","feeling "
+    "blessed","proud of myself"]
 
     if any(w in text for w in sad_words):
         return "sad"
@@ -244,6 +244,10 @@ st.markdown('<p class="subtitle">Your AI Islamic & Motivational Helper</p>',
 
 
 user_input = st.text_input("💬 How are you feeling today?")
+st.write("**Sad moods you can type:** sad, tired, stressed, anxious, alone, crying, depressed, angry, sick, ill, hurt, broken, lost, empty, useless, failure, give up, can't take any more")
+
+st.write("**Happy moods you can type:** happy, grateful, fine, good, hopeful, calm, relaxed, peaceful, feeling blessed, proud of myself")
+
 
 col1, col2, col3 = st.columns(3)
 
