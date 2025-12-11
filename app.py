@@ -179,6 +179,7 @@ st.markdown(
 RESPONSES = {
     "sad": [
         " إِنَّ مَعَ الْعُسْرِ يُسْرًا  *“Indeed, with hardship comes ease.”* (Qur’an 94:6)",
+        "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ And when I am ill, it is He who cures me.” (Qur’an 26:80)",
         "وَمَا كَانَ رَبُّكَ نَسِيًّا “And your Lord is never forgetful.” (Qur’an 19:64)  ",
         "عَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ “Perhaps you dislike something, but it is good for you.” (Qur’an 2:216)",
         "ان الله مع الصّبرين *Allah is with the patient.(Qur’an 2:153) Remember, after every night comes a dawn.”* ",
